@@ -1,14 +1,2 @@
-RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
-Data: 28/11/2026
-Empresa: FarmaVida Distribuidora e Farmácia LTDA
-Responsável: Geice Mara Alexandre
-
-Introdução
-Descrição do Projeto
-Etapa 1
-Etapa 2
-Etapa 3
-Arquitetura da Solução
-Conclusão
-Anexos
+<img width="2918" height="2268" alt="image" src="https://github.com/user-attachments/assets/59e1d3c5-0eb8-49c3-baf6-6cc3bd54eaff" />
 
